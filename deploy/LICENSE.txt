@@ -1,4 +1,4 @@
-Bakvero is a free experiment. Test your restores, and do not make it your only backup.
+Bakvero is a free experiment. Test your restores.
 
 MIT License
 
