@@ -2,7 +2,7 @@
 
 A Windows program that backs up SQL Server, MySQL, MariaDB, PostgreSQL and files on a schedule, stores the backups in one or more places, and restores them. A Windows service does the work, also when nobody is signed in. The **Bakvero** app manages it.
 
-> **This is an experiment, not a finished product.** It was built with Claude, an AI assistant. It has been tested on Linux against real database servers, and the setup program under Wine, but not yet on real Windows. Cloud drives were only tested against stand-ins. Do not make it your only backup.
+> **This is an experiment.** It was built with Claude, an AI assistant. It has been tested on Linux against real database servers, and the setup program under Wine. Cloud drives were only tested against stand-ins.
 
 ![Overview page with sample data](docs/screenshots/overview.png)
 
