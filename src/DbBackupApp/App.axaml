@@ -1,0 +1,40 @@
+<Application xmlns="https://github.com/avaloniaui" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" x:Class="DbBackup.App.App" RequestedThemeVariant="Light">
+  <Application.Resources>
+    <SolidColorBrush x:Key="Ink">#16211F</SolidColorBrush><SolidColorBrush x:Key="Dim">#5C6B67</SolidColorBrush>
+    <SolidColorBrush x:Key="Line">#DCE3E0</SolidColorBrush><SolidColorBrush x:Key="Page">#F3F6F4</SolidColorBrush>
+    <SolidColorBrush x:Key="Accent">#0E6F5C</SolidColorBrush><SolidColorBrush x:Key="Tint">#E4F2EC</SolidColorBrush>
+    <SolidColorBrush x:Key="Good">#1E7F54</SolidColorBrush><SolidColorBrush x:Key="Warn">#9A6200</SolidColorBrush><SolidColorBrush x:Key="Bad">#B93A2E</SolidColorBrush>
+    <SolidColorBrush x:Key="Side">#12302C</SolidColorBrush>
+    <SolidColorBrush x:Key="TextControlBorderBrush">#B4C1BC</SolidColorBrush><SolidColorBrush x:Key="TextControlBorderBrushPointerOver">#7F928B</SolidColorBrush>
+    <SolidColorBrush x:Key="ComboBoxBorderBrush">#B4C1BC</SolidColorBrush><SolidColorBrush x:Key="ComboBoxBorderBrushPointerOver">#7F928B</SolidColorBrush>
+    <SolidColorBrush x:Key="CheckBoxCheckBackgroundStrokeUnchecked">#8A9B95</SolidColorBrush>
+  </Application.Resources>
+  <Application.Styles>
+    <FluentTheme><FluentTheme.Palettes><ColorPaletteResources x:Key="Light" Accent="#0E6F5C" /></FluentTheme.Palettes></FluentTheme>
+    <Style Selector="Window"><Setter Property="FontFamily" Value="fonts:Inter#Inter, Segoe UI"/><Setter Property="FontSize" Value="13.5"/><Setter Property="Foreground" Value="{StaticResource Ink}"/><Setter Property="Background" Value="{StaticResource Page}"/></Style>
+    <Style Selector="TextBlock.h1"><Setter Property="FontSize" Value="24"/><Setter Property="FontWeight" Value="SemiBold"/><Setter Property="LetterSpacing" Value="-0.4"/></Style>
+    <Style Selector="TextBlock.h2"><Setter Property="FontSize" Value="16"/><Setter Property="FontWeight" Value="SemiBold"/></Style>
+    <Style Selector="TextBlock.b"><Setter Property="FontWeight" Value="SemiBold"/></Style>
+    <Style Selector="TextBlock.dim"><Setter Property="Foreground" Value="{StaticResource Dim}"/></Style>
+    <Style Selector="TextBlock.small"><Setter Property="FontSize" Value="12"/></Style>
+    <Style Selector="TextBlock.big"><Setter Property="FontSize" Value="26"/><Setter Property="FontWeight" Value="SemiBold"/><Setter Property="FontFeatures" Value="tnum"/></Style>
+    <Style Selector="TextBlock.good"><Setter Property="Foreground" Value="{StaticResource Good}"/></Style>
+    <Style Selector="TextBlock.warn"><Setter Property="Foreground" Value="{StaticResource Warn}"/></Style>
+    <Style Selector="TextBlock.bad"><Setter Property="Foreground" Value="{StaticResource Bad}"/></Style>
+    <Style Selector="Border.card"><Setter Property="Background" Value="White"/><Setter Property="BorderBrush" Value="{StaticResource Line}"/><Setter Property="BorderThickness" Value="1"/><Setter Property="CornerRadius" Value="8"/></Style>
+    <Style Selector="Button"><Setter Property="CornerRadius" Value="6"/><Setter Property="Padding" Value="13,7"/><Setter Property="Background" Value="White"/><Setter Property="BorderBrush" Value="#C6D0CC"/><Setter Property="BorderThickness" Value="1"/><Setter Property="Cursor" Value="Hand"/><Setter Property="VerticalAlignment" Value="Center"/></Style>
+    <Style Selector="Button:pointerover /template/ ContentPresenter"><Setter Property="Background" Value="#EDF3F0"/><Setter Property="BorderBrush" Value="#9FB0AA"/></Style>
+    <Style Selector="Button.main"><Setter Property="Background" Value="{StaticResource Accent}"/><Setter Property="Foreground" Value="White"/><Setter Property="BorderBrush" Value="{StaticResource Accent}"/><Setter Property="FontWeight" Value="SemiBold"/></Style>
+    <Style Selector="Button.main:pointerover /template/ ContentPresenter"><Setter Property="Background" Value="#0A5647"/><Setter Property="Foreground" Value="White"/><Setter Property="BorderBrush" Value="#0A5647"/></Style>
+    <Style Selector="Button.quiet"><Setter Property="Background" Value="Transparent"/><Setter Property="BorderBrush" Value="Transparent"/></Style>
+    <Style Selector="Button.danger"><Setter Property="Foreground" Value="{StaticResource Bad}"/></Style>
+    <Style Selector="Button.tile"><Setter Property="Padding" Value="14"/><Setter Property="Width" Value="236"/><Setter Property="Height" Value="84"/><Setter Property="Margin" Value="0,0,12,12"/><Setter Property="HorizontalContentAlignment" Value="Stretch"/><Setter Property="BorderBrush" Value="{StaticResource Line}"/><Setter Property="CornerRadius" Value="8"/></Style>
+    <Style Selector="Button.row"><Setter Property="Background" Value="Transparent"/><Setter Property="BorderBrush" Value="Transparent"/><Setter Property="HorizontalAlignment" Value="Stretch"/><Setter Property="HorizontalContentAlignment" Value="Stretch"/><Setter Property="Padding" Value="14,10"/></Style>
+    <Style Selector="Button.row.on"><Setter Property="Background" Value="{StaticResource Tint}"/></Style>
+    <Style Selector="Button.nav"><Setter Property="Background" Value="Transparent"/><Setter Property="BorderBrush" Value="Transparent"/><Setter Property="Foreground" Value="#C5D6D0"/><Setter Property="HorizontalAlignment" Value="Stretch"/><Setter Property="HorizontalContentAlignment" Value="Left"/><Setter Property="Padding" Value="12,9"/><Setter Property="FontSize" Value="14"/></Style>
+    <Style Selector="Button.nav:pointerover /template/ ContentPresenter"><Setter Property="Background" Value="#1C433D"/><Setter Property="BorderBrush" Value="Transparent"/><Setter Property="Foreground" Value="White"/></Style>
+    <Style Selector="Button.nav.on"><Setter Property="Background" Value="#24534B"/><Setter Property="Foreground" Value="White"/><Setter Property="FontWeight" Value="SemiBold"/></Style>
+    <Style Selector="TextBox"><Setter Property="CornerRadius" Value="6"/><Setter Property="MinHeight" Value="34"/></Style>
+    <Style Selector="ComboBox"><Setter Property="CornerRadius" Value="6"/><Setter Property="MinHeight" Value="34"/><Setter Property="HorizontalAlignment" Value="Stretch"/></Style>
+  </Application.Styles>
+</Application>
