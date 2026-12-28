@@ -15,7 +15,7 @@ The pictures show sample data.
 
 ## Download and guides
 
-- **[Download the setup file](https://github.com/abdulgaphar/bakvero/releases/latest)** for 64-bit Windows
+- **[Download the setup file](https://github.com/abdulgaphar/bakvero/raw/main/download/Bakvero-Setup-0.3.1.exe)** for 64-bit Windows
 - [User guide](docs/user-guide.md): backup types, first backup, restore, storage, email codes and common problems
 - [Zero-cost test guide](docs/test-guide.md): test every feature with free tools and accounts
 
@@ -29,7 +29,7 @@ The pictures show sample data.
 
 ## Install
 
-1. Download `Bakvero-Setup-<version>.exe` from the [releases page](https://github.com/abdulgaphar/bakvero/releases/latest) and run it on 64-bit Windows 10, Windows Server 2016 or later. It installs the app and the service. The file is not signed, so Windows SmartScreen warns about it.
+1. Download `Bakvero-Setup-<version>.exe` from the [download folder](download) and run it on 64-bit Windows 10, Windows Server 2016 or later. It installs the app and the service. The file is not signed, so Windows SmartScreen warns about it.
 2. Open **Bakvero** from the Start menu. There is no password. Windows asks for administrator approval instead, because the app can read every backup.
 3. Add a source, a storage place and a job, choose **Run now**, and try a restore.
 

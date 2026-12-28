@@ -82,7 +82,7 @@ INSERT INTO orders VALUES (1, 'first');
 
 These steps cover installation, email codes, one backup and one restore. If one fails, stop and [open an issue](https://github.com/abdulgaphar/bakvero/issues) with the message on the screen.
 
-1. Download `Bakvero-Setup-0.3.1.exe` from the [releases page](https://github.com/abdulgaphar/bakvero/releases/latest) and run it. Windows SmartScreen warns because the setup is not signed yet. Choose **More info**, then **Run anyway**.
+1. Download `Bakvero-Setup-0.3.1.exe` from the [download folder](../download) and run it. Windows SmartScreen warns because the setup is not signed yet. Choose **More info**, then **Run anyway**.
 2. Open **Bakvero** from the Start menu and accept the administrator question.
 3. Open **Email codes**, choose **Set up** and enter: server `127.0.0.1`, port `1025`, security None, no user or password, from `bakvero@test.local`, to `me@test.local`.
 4. Read the six digits in Mailpit, enter them and save the eight recovery codes.

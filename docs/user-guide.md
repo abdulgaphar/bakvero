@@ -46,7 +46,7 @@ Bakvero has two parts. The **service** runs the backups, also when nobody is sig
 
 ### Install
 
-1. Download `Bakvero-Setup-0.3.1.exe` from the [releases page](https://github.com/abdulgaphar/bakvero/releases/latest) and run it on 64-bit Windows 10, Windows Server 2016 or later.
+1. Download `Bakvero-Setup-0.3.1.exe` from the [download folder](../download) and run it on 64-bit Windows 10, Windows Server 2016 or later.
 2. If Windows shows a blue SmartScreen warning, choose **More info**, then **Run anyway**. The setup file is not signed yet.
 3. Accept the terms and finish. Setup installs and starts the service.
 4. Open **Bakvero** from the Start menu. Windows asks for administrator approval. The app has no password of its own.
